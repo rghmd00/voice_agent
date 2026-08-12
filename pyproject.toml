@@ -1,0 +1,23 @@
+[project]
+name = "this-studio"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "av>=18.0.0",
+    "dotenv>=0.9.9",
+    "faster-whisper>=1.2.1",
+    "huggingface-hub>=1.27.0",
+    "ipykernel>=7.3.0",
+    "livekit>=1.1.14",
+    "livekit-agents>=1.6.9",
+    "livekit-plugins-elevenlabs>=1.6.9",
+    "livekit-plugins-openai>=1.6.9",
+    "livekit-plugins-silero>=1.6.9",
+    "pip>=26.2.1",
+    "pydub>=0.25.1",
+    "silero-vad>=6.2.1",
+    "soundfile>=0.14.0",
+    "torchcodec>=0.15.0",
+]
